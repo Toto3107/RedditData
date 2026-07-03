@@ -17,7 +17,7 @@ x-airflow-common:
     - ./pipelines:/opt/airflow/pipelines
     - ./plugins:/opt/airflow/plugins
     - ./tests:/opt/airflow/tests
-    - ./utils:/opt/airflow/utils
+    #uncomment later
    # - ./airflow.cfg:/opt/airflow/airflow.cfg
     - ./requirements.txt:/opt/airflow/requirements.txt
   depends_on:
